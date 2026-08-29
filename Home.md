@@ -1,3 +1,3 @@
 Welcome to the WikiTest wiki!
 
-![alt](https://raw.githubusercontent.com/Doom2fan/WikiTest/refs/heads/main/docs/images/Test.svg)
+![alt](https://github.com/Doom2fan/WikiTest/blob/main/docs/images/Test.svg)
